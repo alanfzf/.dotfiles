@@ -1,6 +1,7 @@
 { self, inputs, ... }:
 {
   flake.nixosConfigurations.wpc = inputs.nixpkgs.lib.nixosSystem {
+    specialArgs = { inherit inputs; };
     modules = [
       inputs.nixos-wsl.nixosModules.default
       self.nixosModules.base

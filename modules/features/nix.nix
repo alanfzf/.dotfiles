@@ -11,10 +11,11 @@ let
     # nix garbage collector
     nix.gc = {
       automatic = true;
-      interval = {
-        Hour = 9;
-        Minute = 30;
-      };
+      dates = "09:30";
+      # interval = {
+      #   Hour = 9;
+      #   Minute = 30;
+      # };
       options = "--delete-older-than 7d";
     };
 
