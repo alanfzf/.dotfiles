@@ -4,7 +4,7 @@ let
     nixpkgs = {
       config.allowUnfree = true;
       overlays = [
-        inputs.neovim-nightly-overlay.overlays.default
+        # inputs.neovim-nightly-overlay.overlays.default
       ];
     };
 
